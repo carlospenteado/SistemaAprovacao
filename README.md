@@ -1,0 +1,44 @@
+# Sistema de Aprovação de Aluno 🎓
+
+Projeto simples desenvolvido em **C#** durante as primeiras semanas do curso de Desenvolvimento de Sistemas da ETEC.
+
+## 📌 Sobre o projeto
+
+O programa recebe o nome do aluno e três notas, calcula a média e informa sua situação acadêmica.
+
+## 🧠 Conceitos praticados
+
+* Variáveis
+* Entrada e saída de dados
+* Conversão de tipos
+* Operações matemáticas
+* `if`
+* `else if`
+* `else`
+* Interpolação de strings
+
+## 📊 Regras
+
+| Média         | Situação    |
+| ------------- | ----------- |
+| 6,0 ou maior  | Aprovado    |
+| 4,0 até 5,9   | Recuperação |
+| Abaixo de 4,0 | Reprovado   |
+
+## ▶️ Como executar
+
+É necessário ter o **.NET SDK** instalado.
+
+No terminal:
+
+```bash
+dotnet run
+```
+
+## 🎯 Objetivo
+
+Este projeto foi desenvolvido como exercício inicial para praticar estruturas condicionais em C# e conceitos básicos de programação.
+
+---
+
+**Projeto acadêmico — Desenvolvimento de Sistemas | ETEC**
