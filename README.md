@@ -42,3 +42,18 @@ Este projeto foi desenvolvido como exercício inicial para praticar estruturas c
 ---
 
 **Projeto acadêmico — Desenvolvimento de Sistemas | ETEC**
+
+## Visão do Sistema de Aprovação
+![Na execução e saída](imagem.png)
+
+# Tecnologias utilizadas
+
+- C#
+
+
+# Autor
+
+Carlos de Camargo Penteado Neto
+
+[https://www.linkedin.com/in/carlos-de-camargo-penteado-neto-83974430]
+
