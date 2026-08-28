@@ -1,6 +1,6 @@
 # Sistema de Aprovação de Aluno 🎓
 
-Projeto simples desenvolvido em **C#** durante as primeiras semanas do curso de Desenvolvimento de Sistemas da ETEC.
+Projeto simples desenvolvido em **C#** durante as primeiras semanas do curso de Desenvolvimento de Sistemas da ETEC de Jaú/2026.
 
 ## 📌 Sobre o projeto
 
